@@ -358,7 +358,8 @@ header.intro .cards{animation-delay:2.3s}
       <script>(function(){var n=document.getElementById('ctn'),t0=performance.now()+600,d=1400;function f(t){var k=Math.min(1,Math.max(0,(t-t0)/d));k=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;n.textContent=Math.round(k*100);if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)})();</script>
     </div>
     <div class="profile rise d2">
-      <img src="assets/me.jpg" srcset="assets/me-168.jpg 168w, assets/me-336.jpg 336w, assets/me-504.jpg 504w, assets/me.jpg 600w" sizes="(max-width:600px) 116px, 168px" alt="Portrait of Dharineesh Athikesavan" width="136" height="136">
+      <img src="assets/me.jpg" srcset="assets/me-168.jpg 168w, assets/me-336.jpg 336w, assets/me-504.jpg 504w, assets/me.jpg 600w" sizes="(max-width:600px) 116px, 168px" alt="Portrait of Dharineesh Athikesavan" width="136" height="136" id="me">
+      <script>(function(){var i=document.getElementById('me'),v=window.visualViewport,s=i.getAttribute('srcset');if(!v)return;v.addEventListener('resize',function(){if(v.scale>1.15)i.removeAttribute('srcset');else if(v.scale<1.05&&!i.hasAttribute('srcset'))i.setAttribute('srcset',s)})})();</script>
       <h1>dharineesh athikesavan</h1>
       <span class="tag"><span id="typed">builds machine learning and deep learning models</span><span class="caret" aria-hidden="true"></span></span>
       <div class="roles">
