@@ -359,7 +359,7 @@ header.intro .cards{animation-delay:2.3s}
     </div>
     <div class="profile rise d2">
       <img src="assets/me.jpg" srcset="assets/me-168.jpg 168w, assets/me-336.jpg 336w, assets/me-504.jpg 504w, assets/me.jpg 600w" sizes="(max-width:600px) 116px, 168px" alt="Portrait of Dharineesh Athikesavan" width="136" height="136" id="me">
-      <script>(function(){var i=document.getElementById('me'),v=window.visualViewport,s=i.getAttribute('srcset');if(!v)return;v.addEventListener('resize',function(){if(v.scale>1.15)i.removeAttribute('srcset');else if(v.scale<1.05&&!i.hasAttribute('srcset'))i.setAttribute('srcset',s)})})();</script>
+      <script>(function(){var i=document.getElementById('me'),v=window.visualViewport,w=[168,336,504];function p(){var n=(i.clientWidth||168)*(window.devicePixelRatio||1)*(v?v.scale:1),f='assets/me.jpg';for(var k=0;k<w.length;k++)if(w[k]>=n){f='assets/me-'+w[k]+'.jpg';break}if(i.getAttribute('src')!==f)i.src=f}i.removeAttribute('srcset');p();if(v)v.addEventListener('resize',p);addEventListener('resize',p)})();</script>
       <h1>dharineesh athikesavan</h1>
       <span class="tag"><span id="typed">builds machine learning and deep learning models</span><span class="caret" aria-hidden="true"></span></span>
       <div class="roles">
