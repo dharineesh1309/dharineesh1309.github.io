@@ -174,6 +174,10 @@ h3{font:600 17px/1.35 var(--sans);margin:0}
 .tile:hover h3 .arrow{transform:translate(2px,-2px);color:var(--ink)}
 .tile p{font-size:15px}
 .tile .proof{padding-top:4px;font:400 12px var(--mono);color:var(--ink)}
+div.tile{position:relative}
+.tile .cover{color:inherit;text-decoration:none}
+.tile .cover::after{content:"";position:absolute;inset:0}
+.tile .demo-link{position:relative;z-index:1;align-self:flex-start;padding-block:4px;font-size:14px;font-weight:500;color:var(--ink);text-underline-offset:4px}
 .score{display:grid;place-content:center;gap:2px;text-align:center;height:100%;background:#2a2826;color:#efe9df}
 .score b{font:600 38px/1.05 var(--sans);letter-spacing:-.03em;color:#efe9df}
 .score span{font:400 11px var(--mono);color:#b5afa5}
@@ -435,14 +439,15 @@ header.intro .cards{animation-delay:2.3s}
       </div>
     </a>
     <div class="tiles">
-      <a class="tile" href="https://github.com/dharineesh1309/Cnvit_project" target="_blank" rel="noopener">
+      <div class="tile">
         <div class="media"><div class="score"><span>two logins</span><b>1 person?</b><span class="path">who really approved it</span></div><span class="kind">ai agent · co-built</span></div>
         <div class="body">
-          <h3>two keys <span class="arrow">↗</span></h3>
+          <h3><a class="cover" href="https://github.com/dharineesh1309/Cnvit_project" target="_blank" rel="noopener">two keys</a> <span class="arrow">↗</span></h3>
           <p>big payments need two people to approve, but the computer only sees two logins. this agent digs through login, door, hr and message records to check it was really two people, and does nothing until a human says yes. i built the agent, the rules and the api.</p>
           <p class="proof">llm agent · gemini + groq · fastapi · reads english, hinglish and tamil</p>
+          <a class="demo-link" href="https://twokeys-wkvi.onrender.com" target="_blank" rel="noopener">try it live ↗</a>
         </div>
-      </a>
+      </div>
       <a class="tile" href="https://github.com/dharineesh1309/adaptive-privacy-healthcare-rag" target="_blank" rel="noopener">
         <div class="media"><div class="score"><span>patient-data masking</span><b>3 levels</b><span class="path">low · medium · high</span></div><span class="kind">llms · rag</span></div>
         <div class="body">
